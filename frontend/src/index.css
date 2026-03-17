@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #fdfbff 0%, #f5f8ff 45%, #f6fbfa 100%);
+  color: #3f4254;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 700;
+  color: #5a4f78;
+}
+
+a {
+  text-decoration: none;
+  color: #7b6ea8;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #665894;
+}
